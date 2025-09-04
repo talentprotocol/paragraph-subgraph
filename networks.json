@@ -1,0 +1,30 @@
+{
+  "base": {
+    "ERC721Factory": {
+      "address": "0x9bf9d0d88c1a835f1052ef0fba325b35bbea127a",
+      "startBlock": 5991685
+    },
+    "ERC721FactoryOld": {
+      "address": "0xb7a72146c3d225fce86797191d3c8c674bc8d58e",
+      "startBlock": 5348012
+    },
+    "FeeManager": {
+      "address": "0x54A57E8Cee1c443d3090F901e85741e4E3Cadba1",
+      "startBlock": 5348001
+    }
+  },
+  "matic": {
+    "ERC721Factory": {
+      "address": "0x3285cE203B073bd009200Dfd416a8fD6DF155A57",
+      "startBlock": 49381975
+    },
+    "ERC721FactoryOld": {
+      "address": "0x71c31a2588bc79fc077950cdbc52b376f725b6e1",
+      "startBlock": 48797868
+    },
+    "FeeManager": {
+      "address": "0xDc184312be2533083987166941D72FF4B6759EB8",
+      "startBlock": 48797846
+    }
+  }
+}
